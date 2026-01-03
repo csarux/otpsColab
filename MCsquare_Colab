@@ -1,0 +1,7 @@
+#!/usr/bin/bash
+
+This_Dir="/root/openTPS_workspace/Simulations/MCsquare_simulation"
+
+export MCsquare_Materials_Dir=$This_Dir/Materials
+
+$This_Dir/MCsquare_linux $1
